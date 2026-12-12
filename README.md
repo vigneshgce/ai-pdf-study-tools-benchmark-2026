@@ -1,97 +1,74 @@
-<!--
-ONE-COMMAND PUBLISH (run from /Users/admin/mine/projects/xxx once ready):
-  cd marketing/github-benchmark-repo && git init -b main && git add README.md && git commit -m "Add 2026 10-tool AI PDF & visual study tools benchmark"
-  gh repo create vigneshgce/ai-pdf-study-tools-benchmark-2026 --public --description "Reproducible 2026 benchmark comparing 10 AI PDF & visual study tools on a real exam chapter PDF workflow" --source . --push
--->
+# AI PDF and visual study tools benchmark (2026)
 
-# AI PDF & Visual Study Tools Benchmark (2026)
+**Which tools returned something we could read from a PDF without signing in?** In our 28 November test, ChatPDF and Mindgrasp returned summaries. None of the 12 tools gave us a full visual lesson from the file before we stopped. We did not compare the quality of paid or signed-in lessons.
 
-An objective, reproducible comparison of **10 AI study tools and visual tutors** tested against the **same real exam chapter PDF workflow** (an 11-page science revision packet, evaluated on web and mobile browsers as of December 2026).
+Clevaa maintains this repository and sells a PDF tutor. [Clevaa](https://clevaa.ai/ai-pdf-tutor) appears in the separate [10-tool comparison](#10-tool-comparison). It was outside the 12-tool test. This is a first-party study.
 
-> **Disclosure:** This benchmark is maintained by the solo founder of [Clevaa](https://clevaa.ai). Because of that bias risk, every tool below gets credit where it genuinely wins, every Clevaa limitation is stated plainly, and any reader or vendor can open an Issue or Pull Request to update a row when a product ships changes.
+## Repeat the signed-out test
 
-- **Full PDF study test write-up:** [7 Best AI Tools That Actually Teach From Your PDF (2026)](https://clevaa.ai/blog/best-ai-pdf-tutors-tested-2026)
-- **Visual & whiteboard tutors deep dive:** [AI Whiteboard Tutors Compared (2026)](https://clevaa.ai/blog/ai-whiteboard-tutors-compared-2026)
-- **Head-to-head breakdowns:** [Clevaa vs NotebookLM](https://clevaa.ai/vs/notebooklm) · [Clevaa vs ChatGPT Study Mode](https://clevaa.ai/vs/chatgpt-study-mode) · [Clevaa vs ChatPDF](https://clevaa.ai/vs/chatpdf) · [Clevaa vs Mindgrasp](https://clevaa.ai/vs/mindgrasp) · [Clevaa vs Turbolearn](https://clevaa.ai/vs/turbolearn)
-- **Subject guides & FAQ:** [AI Biology Tutor](https://clevaa.ai/ai-biology-tutor) · [AI Physics Tutor](https://clevaa.ai/ai-physics-tutor) · [AI Math & CS Tutor](https://clevaa.ai/ai-math-cs-tutor) · [Clevaa FAQ](https://clevaa.ai/faq)
+1. [Download the 11-page Earth science packet](earth-science-notes.pdf). It contains text, image descriptions and Clevaa prompts. It works for checking file access. Use a different, unbranded file for a blind recommendation test.
+2. Start each product in a fresh browser profile, signed out. We used a 390 × 844 mobile viewport. Record the date, country, browser, entry URL and screen size. Check the home screen and one tap beyond it, including an attachment menu if present.
+3. Try the same PDF where a file control is available. Stop at a login, failure or app handoff. Record file selection, the first readable response about the file and elapsed time separately. A selected filename alone does not count.
+4. Check the response against the five topics in the packet. Save the relevant excerpt or a redacted screenshot. If a route has changed, report the new date and steps alongside the original finding.
 
----
+SHA-256 of the packet: `e81615280d89a6982c005d9e62a6f246f8c338e199bf912ff80d1646109b49c3`
 
-## Methodology
+### Results on 28 November 2026
 
-Every tool was evaluated on the same student job: *it is the night before an exam, you have a dense 11-page STEM chapter PDF (multiple concepts and mechanisms), and skimming a text summary is not enough — you need to actually understand how the mechanisms work.*
+| Tool | What happened before sign-in |
+|---|---|
+| ChatPDF | The home page showed a summary covering all five topics and two suggested questions by 15 seconds. |
+| Mindgrasp | Its AI PDF Summarizer displayed notes by 40 seconds. We saw other study tabs but did not test them. |
+| Knowt | The summarizer accepted file selection. Creating material required an account. |
+| ChatGPT | We could type a question. Adding a file required login. |
+| Gemini | The file option was disabled while signed out. |
+| Gemini Notebook (NotebookLM) | The browser offered the app or Google sign-in. |
+| Drawsplain | We found no file picker. Asking about tides by text led to Google sign-in. |
+| StudySim | The upload failed with a reload prompt. We could not establish what would happen after a successful upload. |
+| EaseLearn | Starting a session opened Google sign-in. |
+| Turbo AI (Turbolearn) | Getting started opened a sign-up form. |
+| StudyFetch | The free trial path opened sign-up with a browser check. |
+| Knowable | The route offered an iPhone or Mac app. We found no browser upload there. |
 
-We graded each tool across **7 verifiable criteria**:
-1. **Account gate before custom PDF:** Can a stranger upload a PDF signed out, or is an account required first?
-2. **Primary output format:** Text chat, audio podcast, flashcards, live whiteboard coaching, or custom drawn visual lesson?
-3. **Voice + synchronized drawing:** Does a voice explain step by step while custom diagrams and labels land on cue?
-4. **Interactive movable models:** Can the learner drag sliders or manipulate a visual figure to test intuition?
-5. **Mid-lesson visual interruption:** Can you stop mid-explanation by voice, mark directly on the diagram, or share a photo of your working?
-6. **Active understanding checks:** Does the tool make you predict, check intuition, or answer graded questions before moving on?
-7. **Revision exports & honest pricing:** What can you take away for exam review, and what does the free tier actually include?
+Times are observations from one run. The [original write-up](https://clevaa.ai/blog/best-ai-pdf-tutors-tested-2026) was published on 29 November. The transistor image in it comes from a different lesson.
 
----
+## 10-tool comparison
 
-## 10-Tool Comparison Matrix (December 2026)
+**Evidence reviewed 12 December 2026.** Five tools overlap with the test above. The other five entries use documentation or our own product. An untested account requirement is unknown. The rows describe what a learner can check without assigning a score.
 
-| Tool | Account Needed for Custom PDF? | Primary Output Format | Synced Voice + Drawn Visuals? | Interactive Movable Models? | Active Understanding Checks? | Study Exports | Best For |
-|---|---|---|---|---|---|---|---|
-| **[Clevaa](https://clevaa.ai)** *(author's tool)* | Yes (free account; **2 free Quick sessions**; 21 Library sessions free with zero login) | Spoken step-by-step visual lesson from question, PDF, photo, slides, or notes | **Yes** — custom visuals + timed labels landing as spoken; red-ink circling + voice/photo interrupts | **Yes** — interactive figures & sliders in key scenes | **Yes** — guess-first predictions, tap-on-picture, graded checks | Saved visual study notes, **Revision PDF booklet**, **MP4 video** | Picturing hard STEM & exam chapters step by step from your own PDF or photo |
-| **Google NotebookLM** *(Gemini Notebook)* | Yes (Google sign-in) | Multi-source grounded notes, citations, Audio & Video Overviews | Audio/overview playback; no live interactive drawing board | No | Quizzes & flashcards | Notebook notes, audio/study guides | Synthesizing 5–50 sources & listening on a commute |
-| **ChatGPT Study Mode** | Yes (login required for PDF uploads) | Socratic text chat + optional Voice Mode + static chat images | No synchronized drawn board while speaking | Limited (code/chart generation on request) | Yes (Socratic questioning) | Chat transcript / markdown | Broad multilingual tutoring, math reasoning & general Q&A |
-| **Claude** *(with Artifacts)* | Yes (login required) | High-clarity text explanations + interactive HTML/SVG Artifacts | No built-in synchronized voice narration over drawn scenes | **Yes** (when prompted to build an interactive Artifact) | Only when prompted | Exportable Artifact code / text | Deep conceptual reasoning, coding & custom prompt-built visuals |
-| **ChatPDF** | **No** (~15 s signed-out summary on home page) | Fast text summary + citation-linked PDF Q&A chat | No | No | Only if prompted | Chat history | Pulling one fast answer or summary from a long PDF |
-| **Mindgrasp** | **No** on summarizer page (~40 s); account for full suite | Text notes, summaries, flashcards, quizzes, chat tutor | No | No | Flashcards & quizzes | Notes & study sets | Turning mixed media (lecture recordings + slides + PDFs) into one hub |
-| **Turbolearn** | Yes (account wall) | Structured notes, flashcards, quizzes & podcast audio | No live drawn lesson board | No | Flashcards & quizzes | Notes & flashcard decks | Converting recorded lectures & PDFs into fast revision notes |
-| **HeyPapin** | Yes (account required) | Live spoken AI whiteboard tutor | **Yes** — live whiteboard sketching + voice | Partial (whiteboard canvas) | Interactive voice back-and-forth | Whiteboard session history | Real-time conversational whiteboard coaching |
-| **Aristotle** | Yes (account required) | Guided interactive AI tutor with whiteboard/visuals | **Yes** — spoken explanations + visual board | Partial / topic-dependent | Socratic step checks | Session review | Structured guided tutoring on core subjects |
-| **Solvely Whiteboard** | Yes (account required) | Step-by-step math/STEM problem solver on a whiteboard | **Yes** — step-by-step whiteboard + voice | Equation/step walkthroughs | Guided problem checks | Step solutions | Homework & equation-heavy math/physics problem solving |
+| Tool | A task to try | Basis |
+|---|---|---|
+| ChatPDF | Ask which five topics the file covers. | November test, summary visible |
+| Mindgrasp | Compare the extracted notes with a paragraph from the PDF. | November test, notes visible |
+| ChatGPT | Add the chapter before asking for a guided explanation. | November test, login prompt |
+| Gemini Notebook (NotebookLM) | Add a reading as a source. | November test, sign-in or app prompt |
+| Turbo AI (Turbolearn) | Start a study session from a file. | November test, sign-up prompt |
+| Claude | Ask about text and a figure in a short PDF. | [File support](https://support.claude.com/en/articles/8241126-upload-files-to-claude) |
+| HeyPapin | Attach a PDF and ask for a spoken whiteboard explanation. | [Document and voice guide](https://www.heypapin.com/docs) |
+| Aristotle | Navigate a PDF with a tutor at a shared whiteboard. | [Product description](https://www.heyaristotle.com/) |
+| Solvely | Use a slide or PDF for a spoken lesson and ask a follow-up. | [Whiteboard tutor](https://solvely.ai/ai-tutor) |
+| Clevaa | Ask about a label while the lesson is speaking. Tap Speak or type a question. | [Our PDF workflow](https://clevaa.ai/ai-pdf-tutor) and [voice controls](https://clevaa.ai/voice-ai-tutor) |
 
----
+### What a Clevaa visitor can check
 
-## Where Each Tool Wins (Pick By Your Actual Job Tonight)
+- Open the [Library](https://clevaa.ai/#library) or the [diode exercise](https://clevaa.ai/exam-prep-from-slides) without an account. A recording shows an existing lesson. To ask questions about your own file, sign in.
+- A free account includes two Quick sessions. [Quick sessions](https://clevaa.ai/pricing) take one credit each and run about 7–9 minutes. Full sessions take three credits and run about 15–20 minutes.
+- Bring a chapter up to 30 MB. For a long book, Clevaa uses roughly the first 20–30 pages of text. Choose the lesson language beside Quick and Full, or leave it on Auto. The home and sign-in screens are in English.
+- Check labels and explanations against the source. Examples from the Library include [cryptography](https://clevaa.ai/watch/l_teX_MGrd), [hash tables](https://clevaa.ai/watch/l_RmloAuXS), [derivatives](https://clevaa.ai/watch/l_yDo3n8AD), [common ancestry](https://clevaa.ai/watch/l_VmZkigk5), [bicycle gears](https://clevaa.ai/watch/l_gVBQRQ-X) and [comparative advantage](https://clevaa.ai/watch/l_38Kw2rfS).
 
-- **Multi-document research or listening on the bus → Google NotebookLM (Gemini Notebook).** Unbeatable when you have 10+ PDFs, need strict citation grounding, and want a free Audio Overview.
-- **Need one answer from a PDF in 15 seconds with zero login → ChatPDF.** Fastest signed-out drop zone we tested.
-- **Broad multilingual study, essays, or math reasoning → ChatGPT Study Mode or Claude.** Already open in your browser, strong across dozens of languages, and Claude Artifacts excels when you know how to prompt custom interactive widgets.
-- **Lecture-to-flashcards & rote term memorization → Mindgrasp, Turbolearn** *(or Knowt / Anki)*. Better suited when your exam is 200+ vocabulary definitions rather than conceptual mechanisms.
-- **Live equation coaching / homework walkthroughs → HeyPapin, Aristotle, or Solvely Whiteboard.** Purpose-built for conversational problem solving on a shared canvas.
-- **Stuck on a hard chapter you can't picture from your own PDF, photo, or slides → [Clevaa](https://clevaa.ai).** Built specifically to feel like sitting beside an expert with pen and paper: custom visuals drawn aloud with timed labels, intuition checks, movable figures, red-ink circling + voice/photo interruption mid-sentence, saved visual notes, and revision PDF/MP4 exports.
+## A separate test for teaching from a diagram
 
----
+This is a proposed test. None of the November results measure these skills. Use the same [five-page transistor notes](https://clevaa.ai/media/samples/transistor-exam-notes.pdf#page=2) and prompts in every tool. Record the plan, any sign-in or payment requirement and whether you could actually complete each step.
 
-## Clevaa's Honest Limitations (Verified December 2026)
+> Use page 2. Draw a p-n junction with the battery’s positive terminal on the P side. Ask me to predict what happens to the depletion region if I reverse the battery. Wait for my answer.
 
-1. **English only today:** Both the app interface and the tutor voice are in English (no language selector yet). Use ChatGPT Study Mode, Claude, or NotebookLM if you need Spanish, Hindi, German, or other languages right now.
-2. **Free account required for custom PDFs/photos:** Every custom session is written, visually checked, painted, and voiced from scratch, which carries real compute cost. Custom uploads therefore require a free account (**2 free Quick sessions** of 4–5 min, no card; Plus from `$12/mo` for 6 credits or `₹499/mo` for 3 in India; one-off packs `$14` / `$26` / `$60`). Zero-login exploration is via the **21 public Library sessions**.
-3. **Single-chapter depth, not 50-file synthesis:** Clevaa teaches one chapter, PDF, worksheet photo, slide deck, or question deeply rather than indexing an entire semester archive at once.
-4. **Not a rote flashcard driller:** If you need spaced repetition over 300 anatomy terms, pair Clevaa with Anki or Knowt.
-5. **Crafted from scratch & AI accuracy:** Every custom session is written, visually checked, painted, and voiced from scratch for your question or file (not a pre-canned text reply or *"in seconds"* summary) — Quick runs 4–5 minutes and Full runs 15–20 minutes. And Clevaa is AI and can make mistakes; always verify critical exam formulas and numbers against your textbook or a trusted source.
+While the explanation is playing, try asking “Which charges can move?” Record whether a voice or typed question paused the lesson, whether the tutor addressed the diagram and whether you could resume. If a tool cannot get that far, record the stopping point.
 
----
+<details>
+<summary>Check the prediction after answering</summary>
 
-## Inspect Live Interactive Visual Sessions (Zero Login · `$0.00`)
+With the positive terminal moved to the N side, mobile electrons and holes move away from the junction. The depletion region widens. Fixed ions remain. Before breakdown, a small leakage current can still flow. Compare page 2 with this [explanation of reverse bias](https://www.electronics-tutorials.ws/diode/diode_3.html).
 
-Every Library session below opens directly in the browser with no account required — test the synced voice, timed labels, intuition checks, and interactive sliders directly:
+</details>
 
-| Topic | Subject | Format | Live Interactive Session (No Account) |
-|---|---|---|---|
-| **Public-Key Cryptography** | CS / Security | Full · 6 scenes | [clevaa.ai/watch/l_teX_MGrd](https://clevaa.ai/watch/l_teX_MGrd) |
-| **How a Hash Table Works** | CS / Algorithms | Quick · 6 scenes | [clevaa.ai/watch/l_RmloAuXS](https://clevaa.ai/watch/l_RmloAuXS) |
-| **What a Derivative Really Is** | Calculus / Math | Full · 8 scenes | [clevaa.ai/watch/l_yDo3n8AD](https://clevaa.ai/watch/l_yDo3n8AD) |
-| **Common Ancestry** | Biology / Evolution | Full · 12 scenes | [clevaa.ai/watch/l_VmZkigk5](https://clevaa.ai/watch/l_VmZkigk5) |
-| **How Bicycle Gears Work** | Physics / Mechanics | Full · 11 scenes | [clevaa.ai/watch/l_gVBQRQ-X](https://clevaa.ai/watch/l_gVBQRQ-X) |
-| **Why Countries Trade (Comparative Advantage)** | Economics | Full · 10 scenes | [clevaa.ai/watch/l_38Kw2rfS](https://clevaa.ai/watch/l_38Kw2rfS) |
-| **Browse all 21 free Library sessions** | Multi-subject | Quick & Full | [clevaa.ai/#library](https://clevaa.ai/#library) |
-
----
-
-## Reproduce or Correct a Row
-
-AI study products ship updates weekly. If any tool above added signed-out PDF upload, live synchronized drawing, interactive models, or changed its free tier:
-1. Open a GitHub Issue or Pull Request with a screenshot or public documentation link showing the current behavior.
-2. We re-test and update the matrix monthly with dated verification notes.
-
----
-
-*Entity summary: **Clevaa** (`https://clevaa.ai`) is a personal visual AI tutor that draws as it explains your question or your PDF. Made by one person in India.*
+For a correction, open an issue or pull request with the date, tool, route, account state and the step that changed. Omit private course material, account details and student data.

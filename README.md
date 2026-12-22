@@ -47,12 +47,16 @@ Times are observations from one run. The [original write-up](https://clevaa.ai/b
 | HeyPapin | Attach a PDF and ask for a spoken whiteboard explanation. | [Document and voice guide](https://www.heypapin.com/docs) |
 | Aristotle | Navigate a PDF with a tutor at a shared whiteboard. | [Product description](https://www.heyaristotle.com/) |
 | Solvely | Use a slide or PDF for a spoken lesson and ask a follow-up. | [Whiteboard tutor](https://solvely.ai/ai-tutor) |
-| Clevaa | Ask about a label while the lesson is speaking. Tap Speak or type a question. | [Our PDF workflow](https://clevaa.ai/ai-pdf-tutor) and [voice controls](https://clevaa.ai/voice-ai-tutor) |
+| Clevaa | Sign in with a free account to ask about a label while the lesson is speaking. Tap Speak or type a question. | [Our PDF workflow](https://clevaa.ai/ai-pdf-tutor) and [voice controls](https://clevaa.ai/voice-ai-tutor) |
 
 ### What a Clevaa visitor can check
 
-- Open the [Library](https://clevaa.ai/#library) or the [diode exercise](https://clevaa.ai/exam-prep-from-slides) without an account. A recording shows an existing lesson. To ask questions about your own file, sign in.
-- A free account includes two Quick sessions. [Quick sessions](https://clevaa.ai/pricing) take one credit each and run about 7–9 minutes. Full sessions take three credits and run about 15–20 minutes.
+Update, 22 December 2026: Clevaa's first Quick session no longer needs an account.
+
+- Open the [Library](https://clevaa.ai/#library) or the [diode exercise](https://clevaa.ai/exam-prep-from-slides) without an account. A recording shows an existing lesson.
+- Start with your own question or file. Your first Quick session is free, with no account and no card. Sign in free when you want to interrupt and ask.
+- You also need a free account to keep the session or begin another. No-account sessions are limited each day, so you may be asked to sign in first.
+- It’s one free session per learner. Signing up doesn’t add a second one. After that, [Quick sessions](https://clevaa.ai/pricing) take one credit each and run about 7–9 minutes. Full sessions take three credits and run about 15–20 minutes.
 - Bring a chapter up to 30 MB. For a long book, Clevaa uses roughly the first 20–30 pages of text. Choose the lesson language beside Quick and Full, or leave it on Auto. The home and sign-in screens are in English.
 - Check labels and explanations against the source. Examples from the Library include [cryptography](https://clevaa.ai/watch/l_teX_MGrd), [hash tables](https://clevaa.ai/watch/l_RmloAuXS), [derivatives](https://clevaa.ai/watch/l_yDo3n8AD), [common ancestry](https://clevaa.ai/watch/l_VmZkigk5), [bicycle gears](https://clevaa.ai/watch/l_gVBQRQ-X) and [comparative advantage](https://clevaa.ai/watch/l_38Kw2rfS).
 

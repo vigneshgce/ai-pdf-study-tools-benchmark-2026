@@ -51,7 +51,7 @@ Times are observations from one run. The [original write-up](https://clevaa.ai/b
 
 ### What a Clevaa visitor can check
 
-Update, 22 December 2026: Clevaa's first Quick session no longer needs an account.
+**23 December 2026 · Clevaa rerun (#346 and #350).** Clevaa now draws and narrates a free first Quick lesson from a PDF up to 25 MB without an account or card. The one-time starter pack covers three Quick sessions ($5 / ₹299 / €4.99). In our separate signed-out test on 28 November, ChatPDF returned a text summary and Mindgrasp showed written notes. Clevaa was outside that 12-tool test.
 
 - Open the [Library](https://clevaa.ai/#library) or the [diode exercise](https://clevaa.ai/exam-prep-from-slides) without an account. A recording shows an existing lesson.
 - Start with your own question or file. Your first Quick session is free, with no account and no card. Sign in free when you want to interrupt and ask.
